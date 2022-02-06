@@ -28,37 +28,37 @@ Models:
   * Password
   
 
-Artefakty
+# Artefakty
 
-bin ui win, bin linux ui/staci cli
-cli server bin win + linux
+* bin ui win, bin linux ui/staci cli
+* cli server bin win + linux
 
-Requirements
+# Requirements
 
-Robust
-Multipule Oraganization > Multiple Repository > Multiple modpack >  multiple mod, multiple server
+* Robust
+* Multipule Oraganization > Multiple Repository > Multiple modpack >  multiple mod, multiple server
 
-Organization*
+## Organization*
  - Repo URL list*
  - icon / banner
 
 	
-Repository*
+## Repository*
 - Name*
 - Modpacks*
 	
-Modpack*
+## Modpack*
 - Name*
 - Description
 - icon / banner
 
-Mod*
+## Mod*
 - Name*
 - source / workshop url
 - Paths (files)* (not necesarry in UI)
 - optional (default enabled/disabled) / mandatory*
 
-Server
+## Server
 - Name*
 - Hotsname/IP*
 - gameport*
@@ -66,7 +66,7 @@ Server
 - Password*
 - get steamapi info
 
-Features Client:
+# Features Client:
 
 - Zapinat armu 
 	- windows
@@ -79,11 +79,10 @@ Features Client:
 
 Chunky or simmilar (u updatu se stahuji jenom zmeny, ne cele soubory)*
 
-Features Server
+# Features Server
 Dam mu config file a udela metadata soubor pro Organizaiton aj repa
 
-
-Random poznamky
+# Random poznamky
 
 Client drzi data jakou soubory kterych jmeno je jejich hash, stahuje ze serveru chunky - v metadatech je napsane ktery soubor ma jake chunky, hosti se na serveru addony .pbo ve stejne forme jak je zapina server (storage na serveru jenom jednou)
 
