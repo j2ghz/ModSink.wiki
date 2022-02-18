@@ -96,6 +96,8 @@ hostit repo na dvou serverech - repo ma hash a kdyz je stejny tak je stejne, to 
 
 Config na serveru je yaml / toml vyplnim seznam addonu v modpackoch atp (chci met vsechny addony v jedne slozce a definovat modpacky tady ne po slozkach)
 
+Checkovani jestli soubor addonu je spravne podepsanej prilozenym klicem, pozito jako kontrola jestli soubor ktery admind al neni fucked. - nesmi byt mandatory, nektere addony nejsou podepsane vubec.
+
 TODO
 Benchmark chunking veci - github addonu update mezi stare nove pbo udelat benchmark a porovnat z git diff https://github.com/acemod/ACE3/releases
 test prototypu klienta na modpacku - symlinky 
